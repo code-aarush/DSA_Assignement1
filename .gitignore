@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# C++
+*.exe
+build/
+
+# Java
+*.class
+
+# Generated benchmark outputs
+results/
+graphs/
+
+# VS Code
+.vscode/
